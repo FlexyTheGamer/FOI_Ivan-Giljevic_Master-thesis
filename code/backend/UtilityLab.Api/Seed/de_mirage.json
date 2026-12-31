@@ -1,0 +1,228 @@
+{
+  "id": "de_mirage",
+  "name": "Mirage",
+  "versionId": "f65ddb8e-5f89-540c-89a4-5368fee00dda",
+  "versionLabel": "CS2",
+  "radarImage": "/maps/de_mirage.png",
+  "radarSize": 1024,
+  "originX": -3230,
+  "originY": 1713,
+  "scale": 5,
+  "targets": [
+    {
+      "id": "f6691704-6854-5490-948f-785a956eb987",
+      "name": "Connector",
+      "grenade": "Smoke",
+      "position": {
+        "x": -620.961182,
+        "y": -896.541321,
+        "z": -245.96875
+      },
+      "lineups": [
+        {
+          "id": "789c1b34-f1b3-5b1f-80d5-e319a6c3a4a5",
+          "name": "Connector smoke",
+          "side": "Any",
+          "position": {
+            "x": 1422.800415,
+            "y": 36.437435,
+            "z": -167.96875
+          },
+          "angles": {
+            "pitch": -19.879034,
+            "yaw": -157.98558
+          },
+          "technique": "JumpThrow",
+          "tolerance": 80.0,
+          "author": "Valve (CS2 Map Guides)",
+          "steps": [
+            {
+              "kind": "Position",
+              "text": "Stand in corner against trashcan."
+            },
+            {
+              "kind": "Aim",
+              "text": "Aim at corner of first step up of inner rug pattern."
+            },
+            {
+              "kind": "Throw",
+              "text": "Jump throw: hold left click, jump and release in the air."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e47b16d3-f9ec-562c-b316-b75dea4535df",
+      "name": "Cat",
+      "grenade": "Smoke",
+      "position": {
+        "x": -1218.986694,
+        "y": 230.993698,
+        "z": -167.075867
+      },
+      "lineups": [
+        {
+          "id": "58aeb9d4-594f-5729-bf83-558d6ccaf948",
+          "name": "Cat smoke",
+          "side": "Any",
+          "position": {
+            "x": -160.03125,
+            "y": 887.950684,
+            "z": -135.327759
+          },
+          "angles": {
+            "pitch": -45.698357,
+            "yaw": -134.56871
+          },
+          "technique": "Standing",
+          "tolerance": 80.0,
+          "author": "Valve (CS2 Map Guides)",
+          "steps": [
+            {
+              "kind": "Position",
+              "text": "Stand in Corner."
+            },
+            {
+              "kind": "Aim",
+              "text": "Aim at corner of building."
+            },
+            {
+              "kind": "Throw",
+              "text": "Left click throw, standing still."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2216573d-886c-5e97-a4ca-ef4afd3a2591",
+      "name": "CT",
+      "grenade": "Smoke",
+      "position": {
+        "x": -881.150391,
+        "y": -2455.666992,
+        "z": -108.840164
+      },
+      "lineups": [
+        {
+          "id": "740e0694-ae3c-5452-8546-777dd09048da",
+          "name": "CT smoke",
+          "side": "Any",
+          "position": {
+            "x": 1104.119019,
+            "y": -989.423767,
+            "z": -255.984314
+          },
+          "angles": {
+            "pitch": -28.485451,
+            "yaw": -143.624756
+          },
+          "technique": "JumpThrow",
+          "tolerance": 80.0,
+          "author": "Valve (CS2 Map Guides)",
+          "steps": [
+            {
+              "kind": "Position",
+              "text": "Stand against wall at first corner."
+            },
+            {
+              "kind": "Aim",
+              "text": "Aim at center of wooden beam."
+            },
+            {
+              "kind": "Throw",
+              "text": "Jump throw: hold left click, jump and release in the air."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "376ca5bb-8ac6-5e22-8f81-25a7e6897937",
+      "name": "T Ramp",
+      "grenade": "Smoke",
+      "position": {
+        "x": 374.107513,
+        "y": -1517.422363,
+        "z": -204.01915
+      },
+      "lineups": [
+        {
+          "id": "08412e35-e1bc-53ae-88f9-c90f4b73f3c3",
+          "name": "T Ramp smoke",
+          "side": "Any",
+          "position": {
+            "x": -879.93927,
+            "y": -2264.015137,
+            "z": -171.084412
+          },
+          "angles": {
+            "pitch": -12.249459,
+            "yaw": 31.865582
+          },
+          "technique": "Standing",
+          "tolerance": 80.0,
+          "author": "Valve (CS2 Map Guides)",
+          "steps": [
+            {
+              "kind": "Position",
+              "text": "Stand in Corner."
+            },
+            {
+              "kind": "Aim",
+              "text": "Aim where top of box meets building."
+            },
+            {
+              "kind": "Throw",
+              "text": "Left click throw, standing still."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "895cd406-28fa-5489-9c31-0f3125b1fb71",
+      "name": "Apts",
+      "grenade": "Smoke",
+      "position": {
+        "x": -1747.826416,
+        "y": 784.235596,
+        "z": -45.96875
+      },
+      "lineups": [
+        {
+          "id": "92c7a9a6-224b-5b9b-ba50-1421e3733556",
+          "name": "Apts smoke",
+          "side": "Any",
+          "position": {
+            "x": -2415.96875,
+            "y": -115.758972,
+            "z": -161.772095
+          },
+          "angles": {
+            "pitch": -26.267803,
+            "yaw": 43.402462
+          },
+          "technique": "Standing",
+          "tolerance": 80.0,
+          "author": "Valve (CS2 Map Guides)",
+          "steps": [
+            {
+              "kind": "Position",
+              "text": "Stand in Corner."
+            },
+            {
+              "kind": "Aim",
+              "text": "Aim at the corner of the metal hanger."
+            },
+            {
+              "kind": "Throw",
+              "text": "Left click throw, standing still."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

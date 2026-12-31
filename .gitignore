@@ -1,2 +1,10 @@
 .local/
 ai_context/
+
+# .NET
+bin/
+obj/
+
+# Frontend
+node_modules/
+dist/

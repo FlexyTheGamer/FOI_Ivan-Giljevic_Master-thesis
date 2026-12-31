@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/agent/">
+    <Project Path="agent/UtilityLab.Agent/UtilityLab.Agent.csproj" />
+  </Folder>
+  <Folder Name="/backend/">
+    <Project Path="backend/UtilityLab.Api/UtilityLab.Api.csproj" />
+  </Folder>
+  <Folder Name="/contracts/">
+    <Project Path="contracts/UtilityLab.Contracts/UtilityLab.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/plugin/">
+    <Project Path="plugin/UtilityLab.Plugin/UtilityLab.Plugin.csproj" />
+  </Folder>
+  <Folder Name="/simulator/">
+    <Project Path="simulator/UtilityLab.Simulator/UtilityLab.Simulator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UtilityLab.Tests/UtilityLab.Tests.csproj" />
+  </Folder>
+</Solution>

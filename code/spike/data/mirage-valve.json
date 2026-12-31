@@ -1,0 +1,169 @@
+{
+  "source": "CS2 annotations/official/de_mirage/de_mirage.txt (Valve)",
+  "lineups": [
+    {
+      "name": "Window",
+      "type": "smoke",
+      "jumpThrow": true,
+      "stand": "Stand in corner against stairs.",
+      "aim": "Aim at second shape from the left on inner rug pattern. Left Click Jump Throw.",
+      "position": [
+        1422.953491,
+        -55.96875,
+        -167.96875
+      ],
+      "angles": [
+        -20.407055,
+        -168.492462,
+        0.0
+      ],
+      "aimPoint": [
+        1331.113525,
+        -74.666374,
+        -69.100006
+      ],
+      "destination": null,
+      "threshold": null
+    },
+    {
+      "name": "Connector",
+      "type": "smoke",
+      "jumpThrow": true,
+      "stand": "Stand in corner against trashcan.",
+      "aim": "Aim at corner of first step up of inner rug pattern. Left Click Jump Throw.",
+      "position": [
+        1422.800415,
+        36.437435,
+        -167.96875
+      ],
+      "angles": [
+        -19.879034,
+        -157.98558,
+        0.0
+      ],
+      "aimPoint": [
+        1335.615723,
+        1.187016,
+        -69.96521
+      ],
+      "destination": [
+        -620.961182,
+        -896.541321,
+        -245.96875
+      ],
+      "threshold": 80.0
+    },
+    {
+      "name": "Cat",
+      "type": "smoke",
+      "jumpThrow": false,
+      "stand": "Stand in Corner.",
+      "aim": "Aim at corner of building. Left Click Throw.",
+      "position": [
+        -160.03125,
+        887.950684,
+        -135.327759
+      ],
+      "angles": [
+        -45.698357,
+        -134.56871,
+        0.0
+      ],
+      "aimPoint": [
+        -209.044968,
+        838.193481,
+        -0.077316
+      ],
+      "destination": [
+        -1218.986694,
+        230.993698,
+        -167.075867
+      ],
+      "threshold": 80.0
+    },
+    {
+      "name": "CT",
+      "type": "smoke",
+      "jumpThrow": true,
+      "stand": "Stand against wall at first corner.",
+      "aim": "Aim at center of wooden beam. Left Click Jump Throw.",
+      "position": [
+        1104.119019,
+        -989.423767,
+        -255.984314
+      ],
+      "angles": [
+        -28.485451,
+        -143.624756,
+        0.0
+      ],
+      "aimPoint": [
+        1033.351318,
+        -1041.551025,
+        -146.397324
+      ],
+      "destination": [
+        -881.150391,
+        -2455.666992,
+        -108.840164
+      ],
+      "threshold": 80.0
+    },
+    {
+      "name": "T Ramp",
+      "type": "smoke",
+      "jumpThrow": false,
+      "stand": "Stand in Corner.",
+      "aim": "Aim where top of box meets building. Left Click Throw.",
+      "position": [
+        -879.93927,
+        -2264.015137,
+        -171.084412
+      ],
+      "angles": [
+        -12.249459,
+        31.865582,
+        0.0
+      ],
+      "aimPoint": [
+        -796.94397,
+        -2212.424316,
+        -87.922867
+      ],
+      "destination": [
+        374.107513,
+        -1517.422363,
+        -204.01915
+      ],
+      "threshold": 80.0
+    },
+    {
+      "name": "Apts",
+      "type": "smoke",
+      "jumpThrow": false,
+      "stand": "Stand in Corner.",
+      "aim": "Aim at the corner of the metal hanger. Left Click Throw.",
+      "position": [
+        -2415.96875,
+        -115.758972,
+        -161.772095
+      ],
+      "angles": [
+        -26.267803,
+        43.402462,
+        0.0
+      ],
+      "aimPoint": [
+        -2350.816895,
+        -54.142616,
+        -54.836113
+      ],
+      "destination": [
+        -1747.826416,
+        784.235596,
+        -45.96875
+      ],
+      "threshold": 80.0
+    }
+  ]
+}
